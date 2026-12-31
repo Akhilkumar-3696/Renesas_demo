@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interlock Control Console</title>
+
+    <!-- CSS is loaded in this order to preserve the original appearance. -->
+    <link rel="stylesheet" href="css/01-theme.css">
+    <link rel="stylesheet" href="css/02-layout.css">
+    <link rel="stylesheet" href="css/03-components.css">
+    <link rel="stylesheet" href="css/04-forms.css">
+    <link rel="stylesheet" href="css/05-feedback-login.css">
+    <link rel="stylesheet" href="css/06-responsive.css">
+</head>
+<body>
+    <!-- The app controller renders the selected page here. -->
+    <div id="root"></div>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <div id="modal" class="modal-bg" hidden></div>
+
+    <!-- Classic scripts deliberately support opening index.html from a local
+         file on Windows. No server, bundler or network dependency is required. -->
+    <script defer src="js/core/config.js"></script>
+    <script defer src="js/core/state.js"></script>
+    <script defer src="js/core/icons.js"></script>
+    <script defer src="js/core/ui.js"></script>
+    <script defer src="js/services/device-service.js"></script>
+    <script defer src="js/services/account-service.js"></script>
+    <script defer src="js/services/export-service.js"></script>
+
+    <script defer src="js/pages/dashboard.js"></script>
+    <script defer src="js/pages/door-settings.js"></script>
+    <script defer src="js/pages/interlocking.js"></script>
+    <script defer src="js/pages/network.js"></script>
+    <script defer src="js/pages/rs485.js"></script>
+    <script defer src="js/pages/event-log.js"></script>
+    <script defer src="js/pages/system.js"></script>
+    <script defer src="js/pages/security.js"></script>
+    <script defer src="js/pages/login.js"></script>
+
+    <script defer src="js/core/layout.js"></script>
+    <script defer src="js/app.js"></script>
+</body>
+</html>
