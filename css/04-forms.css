@@ -1,0 +1,112 @@
+/* Settings forms, matrix and input styling */
+
+.forms-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.field {
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+    min-width:0;
+}
+
+.field label {
+    font-size:14px;
+    font-weight:bold;
+}
+
+.field input,.field select,.field textarea {
+    max-width:100%;
+    width:100%;
+    padding:11px 12px;
+    border:1px solid #d5dde9;
+    background:white;
+    color:var(--ink);
+    border-radius:7px;
+    outline-offset:1px;
+}
+
+.field small {
+    color:var(--sub);
+    font-size:12px;
+    line-height:1.45;
+}
+
+.field.check {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+}
+
+.field.check input {
+    width:auto;
+    accent-color:var(--blue);
+}
+
+.form-panel {
+    max-width:980px;
+}
+
+.form-actions {
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    border-top:1px solid var(--line);
+    padding-top:20px;
+    margin-top:24px;
+}
+
+.form-section {
+    margin-bottom:20px;
+}
+
+.form-section h3 {
+    font-size:16px;
+    margin:0 0 15px;
+}
+
+.matrix {
+    border-collapse:collapse;
+    text-align:center;
+    width:100%;
+    max-width:650px;
+}
+
+.matrix th,.matrix td {
+    padding:10px 6px;
+    border:1px solid var(--line);
+    font-size:13px;
+}
+
+.matrix th {
+    background:#f3f6fa;
+    color:#597089;
+}
+
+.matrix input {
+    accent-color:var(--blue);
+    width:19px;
+    height:19px;
+    cursor:pointer;
+}
+
+.matrix .diag {
+    background:#f6f8fb;
+    color:#a0aabb;
+}
+
+.inline-actions {
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+}
+
+.split-list {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+

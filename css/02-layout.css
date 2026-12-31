@@ -1,0 +1,235 @@
+/* Application shell, sidebar and top bar */
+
+.shell {
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:247px 1fr;
+}
+
+.sidebar {
+    background:var(--nav);
+    color:#b7c5d7;
+    min-height:100vh;
+    position:sticky;
+    top:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    padding:28px 17px 17px;
+}
+
+.brand {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:0 9px 28px;
+}
+
+.brand-mark {
+    width:40px;
+    height:40px;
+    border:1px solid #6ca6ff;
+    background:#245595;
+    border-radius:9px;
+    display:grid;
+    place-items:center;
+    color:white;
+    font-size:23px;
+}
+
+.brand strong {
+    display:block;
+    font-size:16px;
+    color:white;
+    letter-spacing:.2px;
+}
+
+.brand small {
+    font-size:12px;
+    display:block;
+    margin-top:4px;
+    color:#a6b5c8;
+}
+
+.nav-caption {
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    color:#8195ae;
+    margin:18px 11px 9px;
+    font-weight:700;
+}
+
+.nav-btn {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    width:100%;
+    background:transparent;
+    border:0;
+    border-radius:7px;
+    padding:12px 11px;
+    color:#bcc9da;
+    text-align:left;
+    font-size:14px;
+    margin:2px 0;
+    white-space:nowrap;
+}
+
+.nav-btn:hover {
+    background:#263952;
+    color:white;
+}
+
+.nav-btn.active {
+    background:#284d80;
+    color:#fff;
+    font-weight:700;
+    box-shadow:inset 3px 0 #72aeff;
+}
+
+.icon {
+    width:19px;
+    height:19px;
+    display:inline-grid;
+    place-items:center;
+    flex-shrink:0;
+}
+
+.icon svg {
+    width:100%;
+    height:100%;
+    stroke:currentColor;
+    fill:none;
+    stroke-width:1.7;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+.nav-bottom {
+    margin-top:auto;
+}
+
+.device-nav {
+    border:1px solid #334761;
+    background:#1a2b42;
+    border-radius:8px;
+    padding:13px;
+    margin:0 2px 14px;
+    font-size:13px;
+}
+
+.device-nav strong {
+    color:#e5edf7;
+}
+
+.device-nav .row {
+    margin:8px 0 0;
+}
+
+.device-nav small {
+    color:#a5b6cd;
+}
+
+.dot {
+    display:inline-block;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#22ae7a;
+    box-shadow:0 0 0 3px #22ae7a20;
+    margin-right:7px;
+}
+
+.dot.amber {
+    background:#e49a31;
+    box-shadow:0 0 0 3px #e49a3120;
+}
+
+.main {
+    min-width:0;
+}
+
+.topbar {
+    height:70px;
+    background:white;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 30px;
+    gap:12px;
+}
+
+.crumb {
+    color:#64748b;
+    font-size:14px;
+}
+
+.crumb b {
+    color:var(--ink);
+}
+
+.top-actions {
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.badge {
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:#edf2f9;
+    color:#546376;
+    padding:6px 10px;
+    border-radius:5px;
+    font-size:12px;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+.badge.green {
+    background:#e4f6ed;
+    color:var(--green);
+}
+
+.badge.amber {
+    background:#fff2df;
+    color:var(--amber);
+}
+
+.badge.blue {
+    background:#e9f0fc;
+    color:var(--blue);
+}
+
+.badge.red {
+    background:#ffe9ec;
+    color:var(--red);
+}
+
+.profile {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:13px;
+}
+
+.avatar {
+    width:34px;
+    height:34px;
+    display:grid;
+    place-items:center;
+    background:#e9eff8;
+    color:#2156a0;
+    border-radius:50%;
+    font-weight:bold;
+}
+
+.content {
+    max-width:1600px;
+    margin:auto;
+    padding:27px 30px 36px;
+}
+

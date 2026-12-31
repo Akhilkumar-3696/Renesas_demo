@@ -1,0 +1,58 @@
+/* Theme colors and base browser styles */
+
+:root {
+    --nav:#142339;
+    --nav2:#1f3048;
+    --blue:#175bce;
+    --ink:#142439;
+    --sub:#69788b;
+    --line:#e1e6ee;
+    --bg:#f4f6f9;
+    --green:#13845a;
+    --amber:#a85f06;
+    --red:#b93349;
+    --white:#fff;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+body {
+    margin:0;
+    background:var(--bg);
+    font-family:Arial,Helvetica,sans-serif;
+    color:var(--ink);
+    font-size:15px;
+}
+
+button,input,select,textarea {
+    font:inherit;
+}
+
+button {
+    cursor:pointer;
+}
+
+button:focus-visible,input:focus-visible,select:focus-visible {
+    outline:3px solid #85b0ff;
+    outline-offset:2px;
+}
+
+button {
+    transition:background .15s,transform .15s;
+}
+
+button:active {
+    transform:translateY(1px);
+}
+
+button:disabled {
+    opacity:.5;
+    cursor:not-allowed;
+}
+
+a {
+    color:var(--blue);
+}
+

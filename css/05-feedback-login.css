@@ -1,0 +1,146 @@
+/* Notifications, dialogs and login */
+
+.toast {
+    position:fixed;
+    right:24px;
+    bottom:24px;
+    z-index:99;
+    border-radius:9px;
+    background:#163e59;
+    color:white;
+    padding:15px 19px;
+    box-shadow:0 8px 30px #132c4b30;
+    font-size:14px;
+    max-width:calc(100vw - 48px);
+}
+
+.toast[hidden] {
+    display:none;
+}
+
+.modal-bg {
+    position:fixed;
+    inset:0;
+    background:#13243a95;
+    display:grid;
+    place-items:center;
+    padding:20px;
+    z-index:50;
+}
+
+.modal-bg[hidden] {
+    display:none;
+}
+
+.modal {
+    max-width:470px;
+    width:100%;
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 10px 60px #132c4b50;
+}
+
+.modal h2 {
+    margin:0 0 10px;
+    font-size:21px;
+}
+
+.modal p {
+    line-height:1.6;
+    color:var(--sub);
+    margin:0 0 18px;
+}
+
+.login-shell {
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    background:white;
+}
+
+.login-left {
+    background:var(--nav);
+    padding:8vw;
+    color:#e9f0fa;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.login-left h1 {
+    font-size:42px;
+    letter-spacing:-1px;
+    line-height:1.15;
+    margin:25px 0 16px;
+}
+
+.login-left p {
+    font-size:16px;
+    color:#b8c8db;
+    line-height:1.6;
+    max-width:470px;
+}
+
+.login-right {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.login-form {
+    max-width:390px;
+    width:100%;
+}
+
+.login-form h2 {
+    font-size:28px;
+    margin:0 0 8px;
+}
+
+.login-form .field {
+    margin:20px 0;
+}
+
+.login-form .btn {
+    width:100%;
+}
+
+.menu-toggle {
+    display:none;
+}
+
+.mobile-brand {
+    display:none;
+}
+
+.empty {
+    padding:20px;
+    text-align:center;
+    color:var(--sub);
+    font-size:14px;
+}
+
+.error {
+    color:var(--red);
+    font-size:13px;
+    min-height:18px;
+}
+
+.filter {
+    display:flex;
+    gap:12px;
+    align-items:center;
+    margin-bottom:14px;
+    flex-wrap:wrap;
+}
+
+.filter input,.filter select {
+    border:1px solid var(--line);
+    border-radius:6px;
+    background:white;
+    padding:9px 12px;
+    max-width:100%;
+}
+
